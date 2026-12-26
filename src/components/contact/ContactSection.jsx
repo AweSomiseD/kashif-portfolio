@@ -15,8 +15,8 @@ const ENDPOINT = import.meta.env.VITE_FORM_ENDPOINT;
 const contactInfo = [
   {
     label: "Email",
-    value: "youremail@gmail.com",
-    href: "mailto:youremail@gmail.com",
+    value: "kashifbutt58321@gmail.com",
+    href: "mailto:kashifbutt58321@gmail.com",
     icon: FaEnvelope,
   },
   {
@@ -37,10 +37,10 @@ const socials = [
     href: "https://www.upwork.com/freelancers/your-username",
     icon: SiUpwork,
   },
-  { label: "GitHub", href: "https://github.com/your-username", icon: FaGithub },
+  { label: "GitHub", href: "https://github.com/AweSomiseD", icon: FaGithub },
   {
     label: "LinkedIn",
-    href: "https://linkedin.com/in/your-username",
+    href: "https://linkedin.com/in/kashif-altaf-merndev",
     icon: FaLinkedinIn,
   },
 ];
@@ -116,10 +116,12 @@ function ContactSection() {
       <div className="mx-auto grid max-w-5xl grid-cols-1 gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-12">
         {/* Left: info */}
         <Reveal>
-          <h2 className="text-2xl font-[Recoleta] sm:text-3xl lg:text-3xl">Get in touch</h2>
+          <h2 className="text-2xl font-[Recoleta] sm:text-3xl lg:text-3xl">
+            Get in touch
+          </h2>
           <p className="mt-3 text-sm leading-6 text-gray-600">
             The fastest way to reach me is through the form, or you can message
-            me directly on Fiverr.
+            me directly on Fiverr & Upwork.
           </p>
 
           <div className="mt-8 space-y-4">
@@ -269,7 +271,7 @@ function ContactSection() {
             {status === "error" && (
               <p className="mt-4 text-sm text-red-600" role="alert">
                 Something went wrong. Please try again, or email me directly at
-                youremail@gmail.com.
+                kashifbutt58321@gmail.com.
               </p>
             )}
           </form>

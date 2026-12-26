@@ -70,7 +70,9 @@ function Navbar({ menuOpen, onMenuOpenChange }) {
         <ul className="hidden items-center justify-end gap-5 lg:flex">
           <li>
             <a
-              href="#"
+              href="https://www.instagram.com/loyalityhitshard?knvt=MW9vNmg3cGIxMXRsbw%3D%3D&utm_source=qr"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="Instagram"
               className="text-gray-500 hover:text-black"
             >
@@ -80,7 +82,9 @@ function Navbar({ menuOpen, onMenuOpenChange }) {
 
           <li>
             <a
-              href="#"
+              href="https://x.com/optimusscar?s=11&t=1E8UIBLVnN_SMM7V7b6WRA"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="X"
               className="text-gray-500 hover:text-black"
             >
@@ -90,7 +94,9 @@ function Navbar({ menuOpen, onMenuOpenChange }) {
 
           <li>
             <a
-              href="#"
+              href="https://www.linkedin.com/in/kashif-altaf-merndev"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="LinkedIn"
               className="text-gray-500 hover:text-black"
             >

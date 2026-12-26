@@ -6,7 +6,7 @@ function CtaSection() {
     <section className="flex min-h-128 flex-col items-stretch bg-white lg:flex-row">
       {/* Left black panel (circle is anchored to its right edge) */}
       <div className="relative flex min-h-88 w-full items-center justify-center bg-black py-8 lg:w-[35%] lg:py-0">
-        <div className="relative z-10 flex h-[18rem] w-[min(18rem,calc(100vw-2rem))] flex-col items-center justify-center rounded-full border-[6px] border-white bg-white px-5 text-center shadow-xl sm:h-80 sm:w-80 sm:px-12 lg:absolute lg:right-0 lg:top-1/2 lg:h-96 lg:w-96 lg:-translate-y-1/2 lg:translate-x-1/2 lg:px-14">
+        <div className="relative z-10 flex h-72 w-[min(18rem,calc(100vw-2rem))] flex-col items-center justify-center rounded-full border-[6px] border-white bg-white px-5 text-center shadow-xl sm:h-80 sm:w-80 sm:px-12 lg:absolute lg:right-0 lg:top-1/2 lg:h-96 lg:w-96 lg:-translate-y-1/2 lg:translate-x-1/2 lg:px-14">
           <h3 className="text-lg leading-[1.2] font-[Recoleta] sm:text-2xl sm:leading-snug lg:text-2xl">
             Do you need a developer? <br /> Request a quote!
           </h3>
@@ -20,7 +20,7 @@ function CtaSection() {
             href="mailto:youremail@gmail.com"
             className="mt-3 text-xs text-blue-500 hover:underline sm:mt-4 sm:text-sm"
           >
-            youremail@gmail.com
+            kashifbutt58321@gmail.com
           </a>
         </div>
       </div>
